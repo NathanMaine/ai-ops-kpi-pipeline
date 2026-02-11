@@ -1,0 +1,13 @@
+{
+  "system_id": "code-review-bot",
+  "period_start": "2025-01-10T00:00:00Z",
+  "period_end": "2025-01-10T23:59:59Z",
+  "kpis": {
+    "requests_total": 150,
+    "requests_success": 145,
+    "requests_error": 5,
+    "latency_p95_ms": 200,
+    "latency_p99_ms": 350,
+    "cost_usd": 3.20
+  }
+}

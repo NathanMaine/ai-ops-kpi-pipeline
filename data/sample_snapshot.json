@@ -1,0 +1,13 @@
+{
+  "system_id": "governed-llm-gateway",
+  "period_start": "2025-01-10T00:00:00Z",
+  "period_end": "2025-01-10T23:59:59Z",
+  "kpis": {
+    "requests_total": 820,
+    "requests_success": 790,
+    "requests_error": 30,
+    "latency_p95_ms": 420,
+    "latency_p99_ms": 800,
+    "cost_usd": 12.35
+  }
+}
