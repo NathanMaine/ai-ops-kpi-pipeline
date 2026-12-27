@@ -12,6 +12,21 @@ The goal is to experiment with a lightweight pipeline that can:
 
 This is a personal R&D prototype, not a production analytics or governance platform.
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 35 tests pass.
+- `python -m src.cli.main ingest --file data/sample_snapshot.json --metrics-log data/metrics.csv` runs without errors.
+<!-- current-status:end -->
+
 ## Quick Start
 
 ### Prerequisites
